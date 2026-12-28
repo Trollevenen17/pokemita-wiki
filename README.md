@@ -1,6 +1,6 @@
-# Wiki de Pokemita Tools
+# Wiki de Pokemita: Ecos
 
-Guía del mod Pokemita Tools para Minecraft 1.21.1 (Fabric) con Cobblemon.
+Guía del mod Pokemita: Ecos para Minecraft 1.21.1 (Fabric) con Cobblemon 1.8 y Cobbled Taxis, los dos obligatorios.
 
 **Ver la wiki:** https://trollevenen17.github.io/pokemita-wiki/
 
